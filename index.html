@@ -11,7 +11,8 @@
 <style>
 body { margin: 0; background: #121116; color: #efedf2; font: 17px/1.5 system-ui, sans-serif }
 main { max-width: 26rem; margin: auto; padding: 3rem 1.25rem }
-h1 { font-size: 2rem; margin: 0 0 .25rem }
+header { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem }
+h1 { font-size: 2.5rem; line-height: 1; margin: 0 }
 h2 { font-size: 1.1rem; margin: 0 }
 p { color: #a09da8; margin: .25rem 0 0 }
 section { margin-top: 1rem; padding: 1.25rem; border: 1px solid #302e36; border-radius: 22px; background: #1c1b20 }
@@ -22,12 +23,12 @@ button { margin-top: .6rem; background: #28262d; color: #cdb0da }
 </head>
 <body>
 <main>
+<header>
 <img src="logo.svg" alt="" width="88" height="88">
 <h1>Ro</h1>
-<p>Weniger am Handy hängen, gemeinsam mit deinen Freunden. Für Android 10 oder neuer.</p>
+</header>
 <section>
 <h2>1. App installieren</h2>
-<p>Android warnt, weil die App nicht aus dem Play Store kommt. Öffne sie danach einmal und erteile die Berechtigungen.</p>
 <a href="https://github.com/TorbenPer/ro/releases/latest/download/Ro.apk">App herunterladen</a>
 </section>
 <section id="invite" hidden>
@@ -36,10 +37,7 @@ button { margin-top: .6rem; background: #28262d; color: #cdb0da }
 <a id="join" class="lime">In Ro beitreten</a>
 <button id="copy" type="button">Klappt nicht? Einladung kopieren</button>
 </section>
-<section id="none">
-<p>Um beizutreten, brauchst du einen Einladungslink von jemandem aus der Gruppe.</p>
-</section>
 </main>
-<script src="invite.js"></script>
+<script src="invite.js?2"></script>
 </body>
 </html>

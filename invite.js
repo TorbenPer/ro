@@ -3,8 +3,6 @@
 function show() {
   const m = /^#([a-z0-9.-]+\/[A-Za-z0-9_-]{22,60}\/[A-Za-z0-9_-]{43})$/.exec(location.hash);
   document.getElementById('invite').hidden = !m;
-  document.getElementById('none').hidden = !!m;
-  if (location.hash === '#update') document.getElementById('none').hidden = true;
   if (!m) return;
   // Fest an Ro gerichtet, damit keine andere App die Einladung abfängt.
   document.getElementById('join').href = 'intent://join/' + m[1] + '#Intent;scheme=ro;package=app.ro;end';

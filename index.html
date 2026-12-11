@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Ro</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+body { margin: 0; background: #121116; color: #efedf2; font: 17px/1.5 system-ui, sans-serif }
+main { max-width: 26rem; margin: auto; padding: 3rem 1.25rem }
+h1 { font-size: 2rem; margin: 0 0 .25rem }
+h2 { font-size: 1.1rem; margin: 0 }
+p { color: #a09da8; margin: .25rem 0 0 }
+section { margin-top: 1rem; padding: 1.25rem; border: 1px solid #302e36; border-radius: 22px; background: #1c1b20 }
+a, button { display: block; box-sizing: border-box; width: 100%; margin-top: 1rem; padding: 1rem; border: 0; border-radius: 16px; background: #7d5a8c; color: #fff; font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer }
+button { margin-top: .6rem; background: #28262d; color: #cdb0da }
+.lime { background: #c4f56b; color: #121116 }
+</style>
+</head>
+<body>
+<main>
+<img src="logo.svg" alt="" width="88" height="88">
+<h1>Ro</h1>
+<p>Weniger am Handy hängen, gemeinsam mit deinen Freunden. Für Android 10 oder neuer.</p>
+<section>
+<h2>1. App installieren</h2>
+<p>Android warnt, weil die App nicht aus dem Play Store kommt. Öffne sie danach einmal und erteile die Berechtigungen.</p>
+<a href="https://github.com/TorbenPer/ro/releases/latest/download/Ro.apk">App herunterladen</a>
+</section>
+<section id="invite" hidden>
+<h2>2. Der Gruppe beitreten</h2>
+<p>Komm nach dem Installieren hierher zurück. In der App gibst du nur noch deinen Namen ein.</p>
+<a id="join" class="lime">In Ro beitreten</a>
+<button id="copy" type="button">Klappt nicht? Einladung kopieren</button>
+</section>
+<section id="none">
+<p>Um beizutreten, brauchst du einen Einladungslink von jemandem aus der Gruppe.</p>
+</section>
+</main>
+<script src="invite.js"></script>
+</body>
+</html>
